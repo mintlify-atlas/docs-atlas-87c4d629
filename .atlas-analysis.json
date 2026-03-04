@@ -1,0 +1,111 @@
+{
+  "projectType": "ai-ml",
+  "projectName": "Flight Insight AI",
+  "projectDescription": "An AI chatbot system that provides intelligent insights into airline experiences using RAG and Google's Gemini Flash models.",
+  "theme": "palm",
+  "primaryColor": "#58aceb",
+  "lightColor": "#6d7e88",
+  "darkColor": "#c9d3db",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/rag-pipeline",
+              "architecture/vector-search"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "components/backend-api",
+              "components/frontend",
+              "components/embeddings",
+              "components/retrieval"
+            ]
+          },
+          {
+            "group": "Data Pipeline",
+            "pages": [
+              "data/web-scraping",
+              "data/data-cleaning",
+              "data/embedding-generation"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/websocket",
+              "api/supported-airlines"
+            ]
+          },
+          {
+            "group": "Python Modules",
+            "pages": [
+              "api/retrieval",
+              "api/embeddings",
+              "api/constants"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "guides/installation",
+              "guides/environment-setup",
+              "guides/deployment"
+            ]
+          },
+          {
+            "group": "Usage",
+            "pages": [
+              "guides/query-examples",
+              "guides/supported-airlines",
+              "guides/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Retrieval-Augmented Generation (RAG) for accurate airline insights",
+    "Real-time WebSocket streaming with FastAPI backend",
+    "Vector similarity search using Pinecone",
+    "Google Gemini Flash integration for NLP",
+    "Automatic airline detection from user queries",
+    "Semantic search across 9 major airlines",
+    "Multi-dimensional review filtering (route, class, traveler type)",
+    "React frontend with responsive UI"
+  ],
+  "publicApiSurface": [
+    "WebSocket endpoint: /ws - Real-time chat interface",
+    "GET /supported-airlines - Returns list of supported airlines",
+    "retrieve_relevant_reviews(query: str) -> Tuple[List[Dict], Dict]",
+    "embed_query(query: str) -> List[float]",
+    "extract_query_parameters(query: str) -> Dict",
+    "create_pinecone_index(index_name: str, dimension: int)",
+    "prepare_metadata(row: pd.Series) -> Dict",
+    "upsert_to_pinecone(index, ids, vectors, metadatas)"
+  ]
+}
